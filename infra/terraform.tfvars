@@ -1,0 +1,5 @@
+aws_region    = "us-east-1"
+zone_name     = "aws.programistich.com"
+ssh_cidr      = "176.104.17.218/32"
+instance_type = "t3.micro"
+key_pair_name = "devops-hw-generated-key"
